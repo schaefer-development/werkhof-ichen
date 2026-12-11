@@ -1,11 +1,11 @@
 <template>
   <v-container>
     <v-row>
-      <v-col cols="12" xs="12" sm="6" md="4">
+      <v-col cols="12" xs="12" sm="6" md="6">
         <v-card rounded="0" flat>
           <v-img
             class="align-end"
-            aspect-ratio="1"
+            aspect-ratio="1.75"
             src="/werkhof_01.jpg"
             alt="werkhof ichen in Lohmar Breidt"
           ></v-img>
@@ -17,11 +17,9 @@
           <v-card-text>
             <p>
               Der „werkhof ichen“ ist ein stilvoll ausgebautes Fachwerkgehöft am
-              Rande des bergischen Landes.
-            </p>
-            <p>
-              Ein großzügiges Platzangebot bietet der Kursraum für verschiedene
-              Kurse und Veranstaltungen in einer anregenden Atmosphäre.
+              Rande des bergischen Landes. Ein großzügiges Platzangebot bietet
+              der Kursraum für verschiedene Kurse und Veranstaltungen in einer
+              anregenden Atmosphäre.
             </p>
             <div>
               <v-btn dark nuxt to="/werkhof" depressed color="ichen_red"
@@ -31,7 +29,7 @@
           </v-card-text>
         </v-card>
       </v-col>
-      <!-- <v-col cols="12" xs="12" sm="6" md="4">
+      <!-- <v-col cols="12" xs="12" sm="6" md="6">
         <v-card rounded="0" flat dark class="ichen_green">
           <v-img
             aspect-ratio="1"
@@ -61,11 +59,11 @@
           </v-card-text>
         </v-card>
       </v-col>-->
-      <v-col cols="12" xs="12" sm="6" md="4">
+      <v-col cols="12" xs="12" sm="6" md="6">
         <v-card rounded="0" flat dark class="ichen_blue">
           <v-img
             class="align-end"
-            aspect-ratio="1"
+            aspect-ratio="1.75"
             src="/sew_detail.jpg"
             alt="Nähen im werkhof ichen"
           ></v-img>
